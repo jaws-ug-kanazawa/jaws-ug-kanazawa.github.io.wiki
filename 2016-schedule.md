@@ -1,0 +1,19 @@
+
+| (予) | 日付 | タイトル           |    〜会    | 注                                          |
+|:----:|:----:|:-------------------|:----------:|:--------------------------------------------|
+|  確  | 4/9  | JAWS-UG金沢 #9     | （週末会） |                                             |
+|  確  | 5/12 | JAWS-UG金沢 #10    | （平日会） |                                             |
+|  予  | 6/?  | JAWS-UG金沢 Meetup | （懇親会） |                                             |
+|  予  | 7/9  | JAWS-UG金沢 #11    | （週末会） |                                             |
+|  予  | 8/26 | JAWS-UG金沢 #12    | （平日会） | ※「AWS Cloud Roadshow 金沢」ナイトイベント |
+|  予  | 9/?  | JAWS-UG金沢 Meetup | （懇親会） |                                             |
+|  予  | 10/? | JAWS-UG金沢 #13    | （週末会） | ※10/8は連休なので開催なし                  |
+|  予  | 11/? | JAWS-UG金沢 #14    | （平日会） |                                             |
+|  予  | 12/? | JAWS-UG金沢 Meetup | （懇親会） | ※忘年会                                    |
+
+# ICAL (Google カレンダー)
+[ICAL](https://calendar.google.com/calendar/ical/tj1j0vjp6galpasigruh7pfkm8%40group.calendar.google.com/public/basic.ics)
+GoogleカレンダーのICALです。
+
+<iframe src="https://calendar.google.com/calendar/embed?src=tj1j0vjp6galpasigruh7pfkm8%40group.calendar.google.com&ctz=Asia/Tokyo" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
+
