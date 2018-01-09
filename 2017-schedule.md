@@ -9,9 +9,9 @@
 |  済  |  7/14(金) | JAWS-UG金沢 #24        | （週末会） | 加藤がミスって平日開催しちゃいました           |
 |  済  |  8/10(木) | JAWS-UG金沢 #25        | （平日会） | 金が祝日なため、木曜開催                      |
 |  済  |  9/16(土) | JAWS-UG金沢 #26 GitHub | （合同勉強会） |                                         |
-|  予  | 10/13(金) | JAWS-UG金沢 #27        | （懇親会） |                                             |
-|  予  | 11/17(土) | JAWS-UG金沢 #28        | （平日会） |                                             |
-|  予  | 12/??(？) | JAWS-UG金沢 #29 Meetup | （懇親会） |                                             |
+|  済  | 10/13(金) | JAWS-UG金沢 #27        | （懇親会） |                                             |
+|  済  | 11/17(土) | JAWS-UG金沢 #28        | （平日会） |                                             |
+|  済  | 12/20(水) | JAWS-UG金沢 #29 Meetup | （懇親会） |                                             |
 
 # ICAL (Google カレンダー)
 [ICAL](https://calendar.google.com/calendar/ical/tj1j0vjp6galpasigruh7pfkm8%40group.calendar.google.com/public/basic.ics)
